@@ -1,1 +1,28 @@
+# LOGISTIC REGRESSION MODEL CODED FROM SCRATCH
+
 This was one of my first ML projects — a basic logistic regression model built while learning supervised learning fundamentals. Part of my learning journey documented on GitHub.
+
+This was one of my first ML projects — a basic linear regression model built while learning supervised learning fundamentals. Part of my learning journey documented on GitHub.
+
+TRAINED ON INSOSPHERE DATASET
+
+
+# MY MODEL'S LOSS CURVE
+<img width="570" height="455" alt="image" src="https://github.com/user-attachments/assets/2afa8d86-7e5e-44d5-89ce-afe8cebe3bf3" />
+
+# MY MODEL'S ROC CURVE
+<img width="567" height="455" alt="image" src="https://github.com/user-attachments/assets/373ac9d3-45c5-46ed-b9f8-5f5da4d75512" />
+
+# MY MODEL COMPARED TO SKLEARN LOGISTIC REGRESSION MODEL
+MY MODEL AUC SCORE: 0.8073089700996677
+
+SKLEARN AUC SCORE:  0.7990033222591362
+
+MY MODEL'S WEIGHTS: [-1.77285039(INTERCEPT) 10.42751035  0.          1.93479127  1.41802432  0.325283563.57232538  1.69229936  3.51418257  2.46120618  0.28490516 -2.6197684 -2.20685984  1.0514607  -0.80650349  3.15448264 -3.31185154  0.38710767  1.04935388 -3.88773432  0.4101113  -1.86748584 -1.82497162  0.18799072 1.3475364   2.44253808 -1.26681594 -3.38992901  0.95151101  1.16432406 3.92651143  4.38392248  0.3110477  -1.46530461 -2.37316813]
+
+SKLEARN WEIGHTS: 
+
+Sklearn intercept:
+[-2.49279048]
+Sklearn coefficients:
+[[ 1.27831065e+01  0.00000000e+00  2.06844785e+00  1.52799485e+00  4.93814249e-01  3.86785593e+00  1.81430166e+00  3.86030116e+00  2.73360664e+00  5.78576220e-01 -3.06813151e+00 -2.65101024e+00  1.14377129e+00 -1.15265903e+00  3.95333278e+00 -3.85923335e+00  2.67384547e-01  1.08030453e+00 -4.56253583e+00  7.97931559e-01 -2.28254672e+00 -1.97642846e+00 -7.85630255e-03  1.51978938e+00  2.76109659e+00 -1.59011511e+00 -3.71430454e+00  1.29095525e+00  1.34693284e+00  4.29494234e+00  5.07871308e+00  5.21086272e-01 -1.62931136e+00 -2.59350234e+00]]
